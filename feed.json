@@ -110,6 +110,15 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "T.a.r. per il Lazio",
+    "data": "19 ott",
+    "titolo": "Accesso difensivo e procedure comparative interne.",
+    "sintesi": "T.a.r. per il Lazio, sezione V-ter, 19 ottobre 2026, n. 16475 - Pres. Di Nezza, Est. Sbarra",
+    "speech": "T.a.r. per il Lazio ha deciso: Accesso difensivo e procedure comparative interne.."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "3 nov",
     "titolo": "Legittimo l’atto regionale di programmazione che incentiva l’overbooking delle prenotazioni sanitarie senza incidere sul lavoro dei medici.",
@@ -117,7 +126,7 @@
     "speech": "Consiglio di Stato ha deciso: Legittimo l’atto regionale di programmazione che incentiva l’overbooking delle prenotazioni sanitarie senza incidere sul lavoro dei medici.."
   },
   {
-    "id": 14,
+    "id": 15,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "3 nov",
@@ -126,22 +135,13 @@
     "speech": "Consiglio di Stato ha deciso: Spetta al giudice tributario l’impugnazione della risoluzione interpretativa dell’Agenzia delle entrate connessa a uno specifico rapporto tributario.."
   },
   {
-    "id": 15,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "T.a.r. per la Sicilia",
     "data": "22 ott",
     "titolo": "Alienazione di immobili sottoposti a vincolo: la Soprintendenza può dettare prescrizioni, purché determinate e adeguatamente motivate.",
     "sintesi": "T.a.r. per la Sicilia, Catania, sezione III, 22 ottobre 2026, n. 2731 - Pres. Lento, Est. Ventura",
     "speech": "T.a.r. per la Sicilia ha deciso: Alienazione di immobili sottoposti a vincolo: la Soprintendenza può dettare prescrizioni, purché determinate e adeguatamente motivate.."
-  },
-  {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "T.a.r. per la Campania",
-    "data": "26 ott",
-    "titolo": "L'esercizio della opzione di proroga di un affidamento pubblico in essere presuppone unicamente la prova della correlazione con la nuova gara in itinere.",
-    "sintesi": "T.a.r. per la Campania, Salerno, sezione I, 26 ottobre 2026, n. 1638 - Pres. Mezzacapo, Est. Capizzi",
-    "speech": "T.a.r. per la Campania ha deciso: L'esercizio della opzione di proroga di un affidamento pubblico in essere presuppone unicamente la prova della correlazione con la nuova gara in itinere.."
   },
   {
     "id": 17,
