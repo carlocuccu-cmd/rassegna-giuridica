@@ -110,6 +110,24 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "Consiglio di Stato",
+    "data": "3 nov",
+    "titolo": "Legittimo l’atto regionale di programmazione che incentiva l’overbooking delle prenotazioni sanitarie senza incidere sul lavoro dei medici.",
+    "sintesi": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7993 - Pres. Corradino, Est. Scarpato",
+    "speech": "Consiglio di Stato ha deciso: Legittimo l’atto regionale di programmazione che incentiva l’overbooking delle prenotazioni sanitarie senza incidere sul lavoro dei medici.."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
+    "fonte": "Consiglio di Stato",
+    "data": "3 nov",
+    "titolo": "Spetta al giudice tributario l’impugnazione della risoluzione interpretativa dell’Agenzia delle entrate connessa a uno specifico rapporto tributario.",
+    "sintesi": "Consiglio di Stato, sezione VI, 3 novembre 2026, n. 7967 - Pres. De Felice, Est. Gallone",
+    "speech": "Consiglio di Stato ha deciso: Spetta al giudice tributario l’impugnazione della risoluzione interpretativa dell’Agenzia delle entrate connessa a uno specifico rapporto tributario.."
+  },
+  {
+    "id": 15,
+    "tag": "amministrativo",
     "fonte": "T.a.r. per la Sicilia",
     "data": "22 ott",
     "titolo": "Alienazione di immobili sottoposti a vincolo: la Soprintendenza può dettare prescrizioni, purché determinate e adeguatamente motivate.",
@@ -117,7 +135,7 @@
     "speech": "T.a.r. per la Sicilia ha deciso: Alienazione di immobili sottoposti a vincolo: la Soprintendenza può dettare prescrizioni, purché determinate e adeguatamente motivate.."
   },
   {
-    "id": 14,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "T.a.r. per la Campania",
     "data": "26 ott",
@@ -126,31 +144,13 @@
     "speech": "T.a.r. per la Campania ha deciso: L'esercizio della opzione di proroga di un affidamento pubblico in essere presuppone unicamente la prova della correlazione con la nuova gara in itinere.."
   },
   {
-    "id": 15,
+    "id": 17,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "16 ott",
     "titolo": "Depositi fiscali di prodotti energetici: legittimi i requisiti autorizzatori nazionali a tutela dell’erario e contro le frodi sulle accise.",
     "sintesi": "Consiglio di Stato, sezione IV, 16 ottobre 2026, n. 7572 – Pres. f.f. Franconiero, Est. Addesso",
     "speech": "Consiglio di Stato ha deciso: Depositi fiscali di prodotti energetici: legittimi i requisiti autorizzatori nazionali a tutela dell’erario e contro le frodi sulle accise.."
-  },
-  {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "TAR",
-    "data": "9 nov",
-    "titolo": "Presentazione dell’offerta su piattaforma informatica errata e principio della par condicio competitorum.",
-    "sintesi": "T.r.g.a. Trento, 9 novembre 2026, n. 192 - Pres. Farina, Est. Cappellano",
-    "speech": "TAR. Presentazione dell’offerta su piattaforma informatica errata e principio della par condicio competitorum.. T.r.g.a. Trento, 9 novembre 2026, n. 192 - Pres. Farina, Est. Cappellano."
-  },
-  {
-    "id": 17,
-    "tag": "amministrativo",
-    "fonte": "Consiglio di Stato",
-    "data": "19 nov",
-    "titolo": "L'elenco delle attività assoggettabili al regime della white list prefettizia è tassativo.",
-    "sintesi": "Consiglio di Stato, sezione III, 19 novembre 2026, n. 8447, Pres. Greco, Est. D'Angelo",
-    "speech": "Consiglio di Stato ha deciso: L'elenco delle attività assoggettabili al regime della white list prefettizia è tassativo.."
   },
   {
     "id": 18,
