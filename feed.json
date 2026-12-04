@@ -110,6 +110,24 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "T.a.r. per la Lombardia",
+    "data": "24 nov",
+    "titolo": "Sul giudice competente sull'istanza di esecuzione di una misura cautelare accolta in riforma di quella di primo grado.",
+    "sintesi": "T.a.r. per la Lombardia, Brescia, sezione I, ordinanza 24 novembre 2026, n. 1641 - Pres. Gabricci, Est. Fede",
+    "speech": "T.a.r. per la Lombardia ha deciso: Sul giudice competente sull'istanza di esecuzione di una misura cautelare accolta in riforma di quella di primo grado.."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
+    "fonte": "Consiglio di Stato",
+    "data": "3 nov",
+    "titolo": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+    "sintesi": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963 - Pres. G. Lamberti, Est. Basilico",
+    "speech": "Consiglio di Stato ha deciso: Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.."
+  },
+  {
+    "id": 15,
+    "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "5 nov",
     "titolo": "Sul difetto di motivazione del provvedimento di ripristino in caso di mutamento di destinazione d'uso.",
@@ -117,7 +135,7 @@
     "speech": "Consiglio di Stato ha deciso: Sul difetto di motivazione del provvedimento di ripristino in caso di mutamento di destinazione d'uso.."
   },
   {
-    "id": 14,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "T.a.r. per il Lazio",
     "data": "5 nov",
@@ -126,7 +144,7 @@
     "speech": "T.a.r. per il Lazio ha deciso: Proroga delle concessioni demaniali marittime gestite per finalità turistico-ricreative.."
   },
   {
-    "id": 15,
+    "id": 17,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "13 nov",
@@ -135,25 +153,25 @@
     "speech": "Consiglio di Stato ha deciso: Guardia di finanza: natura delle procedure riservate di reclutamento, possesso dei requisiti morali ed effetti della riabilitazione penale.."
   },
   {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "Consiglio di Stato",
-    "data": "11 nov",
-    "titolo": "Sul giudizio elettorale e sulla mancata corrispondenza numerica tra schede autenticate e somma delle schede votate e residue.",
-    "sintesi": "Consiglio di Stato, sezione V, 11 novembre 2026, n. 8227 - Pres. Sabatino, Est. Santini",
-    "speech": "Consiglio di Stato ha deciso: Sul giudizio elettorale e sulla mancata corrispondenza numerica tra schede autenticate e somma delle schede votate e residue.."
-  },
-  {
-    "id": 17,
-    "tag": "amministrativo",
-    "fonte": "T.a.r. per la Campania",
-    "data": "30 ott",
-    "titolo": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
-    "sintesi": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147 - Pres. Nunziata, Est. Palmarini",
-    "speech": "T.a.r. per la Campania ha deciso: Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.."
-  },
-  {
     "id": 18,
+    "tag": "fiscale",
+    "fonte": "Gazzetta Ufficiale",
+    "data": "3 dic",
+    "titolo": "Analisi e verifica d'impatto della regolamentazione e consultazione - regolamento",
+    "sintesi": "D.P.C.M. 14 ottobre 2026, n. 223",
+    "speech": "Gazzetta Ufficiale. Analisi e verifica d'impatto della regolamentazione e consultazione - regolamento. Riferimento normativo: D.P.C.M. 14 ottobre 2026, n. 223."
+  },
+  {
+    "id": 19,
+    "tag": "fiscale",
+    "fonte": "Gazzetta Ufficiale",
+    "data": "3 dic",
+    "titolo": "Requisiti minimi di sicurezza delle macchine agricole - regolamento",
+    "sintesi": "Decreto 21 ottobre 2026, n. 224",
+    "speech": "Gazzetta Ufficiale. Requisiti minimi di sicurezza delle macchine agricole - regolamento. Riferimento normativo: Decreto 21 ottobre 2026, n. 224."
+  },
+  {
+    "id": 20,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "2 dic",
@@ -162,7 +180,7 @@
     "speech": "Gazzetta Ufficiale. Istituti e luoghi della cultura - spazi per l'allattamento e la cura dei neonati. Riferimento normativo: L. 18 novembre 2026, n. 222."
   },
   {
-    "id": 19,
+    "id": 21,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "1 dic",
@@ -171,7 +189,7 @@
     "speech": "Gazzetta Ufficiale. Istruttorie ambientali, problemi climatici, economia circolare - conversione d.l. 177/2026. Riferimento normativo: L.  30 novembre 2026, n. 221."
   },
   {
-    "id": 20,
+    "id": 22,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "30 nov",
@@ -180,7 +198,7 @@
     "speech": "Gazzetta Ufficiale. Infrastrutture, trasporti e societa' pubbliche - disposizioni urgenti. Riferimento normativo: D.L. 30 novembre 2026, n. 220."
   },
   {
-    "id": 21,
+    "id": 23,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "27 nov",
@@ -189,7 +207,7 @@
     "speech": "Gazzetta Ufficiale. Giustizia, ministero dell'interno, impianti di interesse strategico - conversione d.l. 168/2026. Riferimento normativo: L.  27 novembre 2026, n. 218."
   },
   {
-    "id": 22,
+    "id": 24,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "27 nov",
@@ -198,7 +216,7 @@
     "speech": "Gazzetta Ufficiale. Integrazione studenti stranieri, scuola e ricerca - conversione d.l. 170/2026. Riferimento normativo: L.  27 novembre 2026, n. 219."
   },
   {
-    "id": 23,
+    "id": 25,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "26 nov",
@@ -207,7 +225,7 @@
     "speech": "Gazzetta Ufficiale. Assistenza spirituale per la protezione civile - intesa pcm e cei. Riferimento normativo: D.P.R.  15 settembre 2026, n. 217."
   },
   {
-    "id": 24,
+    "id": 26,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "25 nov",
@@ -216,30 +234,12 @@
     "speech": "Gazzetta Ufficiale. Ordinamento forense - riforma. Riferimento normativo: D.Lgs. 25 novembre 2026, n. 216."
   },
   {
-    "id": 25,
+    "id": 27,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "24 nov",
     "titolo": "Disposizioni in materia di cinema",
     "sintesi": "L.  6 novembre 2026, n. 214",
     "speech": "Gazzetta Ufficiale. Disposizioni in materia di cinema. Riferimento normativo: L.  6 novembre 2026, n. 214."
-  },
-  {
-    "id": 26,
-    "tag": "fiscale",
-    "fonte": "Gazzetta Ufficiale",
-    "data": "24 nov",
-    "titolo": "Antisemitismo - disposizioni per il contrasto",
-    "sintesi": "L.  23 novembre 2026, n. 215",
-    "speech": "Gazzetta Ufficiale. Antisemitismo - disposizioni per il contrasto. Riferimento normativo: L.  23 novembre 2026, n. 215."
-  },
-  {
-    "id": 27,
-    "tag": "fiscale",
-    "fonte": "Gazzetta Ufficiale",
-    "data": "23 nov",
-    "titolo": "Protezione civile - disposizioni",
-    "sintesi": "L.  12 novembre 2026, n. 212",
-    "speech": "Gazzetta Ufficiale. Protezione civile - disposizioni. Riferimento normativo: L.  12 novembre 2026, n. 212."
   }
 ]
