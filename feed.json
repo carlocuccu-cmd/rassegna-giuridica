@@ -110,6 +110,15 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "T.a.r. per Lazio",
+    "data": "11 nov",
+    "titolo": "Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.",
+    "sintesi": "T.a.r. per Lazio, sezione I-bis, 11 novembre 2026, n. 17848 - Pres. Iannini, Est. De Martino",
+    "speech": "T.a.r. per Lazio ha deciso: Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
     "fonte": "T.a.r. per la Sicilia",
     "data": "30 ott",
     "titolo": "Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.",
@@ -117,7 +126,7 @@
     "speech": "T.a.r. per la Sicilia ha deciso: Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.."
   },
   {
-    "id": 14,
+    "id": 15,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "18 nov",
@@ -126,22 +135,13 @@
     "speech": "Consiglio di Stato ha deciso: Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.."
   },
   {
-    "id": 15,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "14 set",
     "titolo": "Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.",
     "sintesi": "Consiglio di Stato, sezione VII, 14 settembre 2026, n. 6874 - Pres. f.f. Franconiero, Est. Di Carlo",
     "speech": "Consiglio di Stato ha deciso: Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.."
-  },
-  {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "Consiglio di Stato",
-    "data": "23 ott",
-    "titolo": "Mutamento di destinazione d'uso da magazzino o deposito a residenziale: necessità del permesso di costruire e irrilevanza autonoma dei singoli vani interni.",
-    "sintesi": "Consiglio di Stato, sezione II, 23 ottobre 2026, n. 7731 - Pres. f.f. Tarantino, Est. Manzione",
-    "speech": "Consiglio di Stato ha deciso: Mutamento di destinazione d'uso da magazzino o deposito a residenziale: necessità del permesso di costruire e irrilevanza autonoma dei singoli vani interni.."
   },
   {
     "id": 17,
