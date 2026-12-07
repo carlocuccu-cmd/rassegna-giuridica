@@ -110,6 +110,15 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "TAR",
+    "data": "9 nov",
+    "titolo": "Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.",
+    "sintesi": "Consiglio di giustizia amministrativa per la Regione Siciliana, sezione giurisdizionale, 9 novembre 2026, n. 757 - Pres. Giovagnoli, Est. La Greca",
+    "speech": "TAR. Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.. Consiglio di giustizia amministrativa per la Regione Siciliana, sezione giurisdizionale, 9 novembre 2026, n. 757 - Pres. Giovagnoli, Est. La Greca."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
     "fonte": "T.a.r. per Lazio",
     "data": "11 nov",
     "titolo": "Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.",
@@ -117,7 +126,7 @@
     "speech": "T.a.r. per Lazio ha deciso: Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.."
   },
   {
-    "id": 14,
+    "id": 15,
     "tag": "amministrativo",
     "fonte": "T.a.r. per la Sicilia",
     "data": "30 ott",
@@ -126,22 +135,13 @@
     "speech": "T.a.r. per la Sicilia ha deciso: Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.."
   },
   {
-    "id": 15,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "Consiglio di Stato",
     "data": "18 nov",
     "titolo": "Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.",
     "sintesi": "Consiglio di Stato, sezione V, 18 novembre 2026, n. 8432 - Pres. Caringella, Est. Perotti",
     "speech": "Consiglio di Stato ha deciso: Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.."
-  },
-  {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "Consiglio di Stato",
-    "data": "14 set",
-    "titolo": "Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.",
-    "sintesi": "Consiglio di Stato, sezione VII, 14 settembre 2026, n. 6874 - Pres. f.f. Franconiero, Est. Di Carlo",
-    "speech": "Consiglio di Stato ha deciso: Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.."
   },
   {
     "id": 17,
