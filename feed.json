@@ -110,6 +110,15 @@
   {
     "id": 13,
     "tag": "amministrativo",
+    "fonte": "T.a.r. per il Lazio",
+    "data": "23 nov",
+    "titolo": "Diritto all’Indennità di servizio aereo (ISA) e relativi presupposti.",
+    "sintesi": "T.a.r. per il Lazio, sezione I bis, 23 novembre 2026, n. 18491 - Pres. Ricchiuto, Est. Grauso",
+    "speech": "T.a.r. per il Lazio ha deciso: Diritto all’Indennità di servizio aereo (ISA) e relativi presupposti.."
+  },
+  {
+    "id": 14,
+    "tag": "amministrativo",
     "fonte": "TAR",
     "data": "9 nov",
     "titolo": "Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.",
@@ -117,7 +126,7 @@
     "speech": "TAR. Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.. Consiglio di giustizia amministrativa per la Regione Siciliana, sezione giurisdizionale, 9 novembre 2026, n. 757 - Pres. Giovagnoli, Est. La Greca."
   },
   {
-    "id": 14,
+    "id": 15,
     "tag": "amministrativo",
     "fonte": "T.a.r. per Lazio",
     "data": "11 nov",
@@ -126,7 +135,7 @@
     "speech": "T.a.r. per Lazio ha deciso: Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.."
   },
   {
-    "id": 15,
+    "id": 16,
     "tag": "amministrativo",
     "fonte": "T.a.r. per la Sicilia",
     "data": "30 ott",
@@ -135,16 +144,16 @@
     "speech": "T.a.r. per la Sicilia ha deciso: Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.."
   },
   {
-    "id": 16,
-    "tag": "amministrativo",
-    "fonte": "Consiglio di Stato",
-    "data": "18 nov",
-    "titolo": "Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.",
-    "sintesi": "Consiglio di Stato, sezione V, 18 novembre 2026, n. 8432 - Pres. Caringella, Est. Perotti",
-    "speech": "Consiglio di Stato ha deciso: Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.."
+    "id": 17,
+    "tag": "fiscale",
+    "fonte": "Gazzetta Ufficiale",
+    "data": "7 dic",
+    "titolo": "Iva per l'era digitale - attuazione direttiva (ue)",
+    "sintesi": "D.Lgs. 18 novembre 2026, n. 227",
+    "speech": "Gazzetta Ufficiale. Iva per l'era digitale - attuazione direttiva (ue). Riferimento normativo: D.Lgs. 18 novembre 2026, n. 227."
   },
   {
-    "id": 17,
+    "id": 18,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "4 dic",
@@ -153,7 +162,7 @@
     "speech": "Gazzetta Ufficiale. Personale forze armate e forze di polizia - accordi sindacali 2025/2027. Riferimento normativo: G.U. n.283 del 4/12/2026, S.O. n.44."
   },
   {
-    "id": 18,
+    "id": 19,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "3 dic",
@@ -162,7 +171,7 @@
     "speech": "Gazzetta Ufficiale. Analisi e verifica d'impatto della regolamentazione e consultazione - regolamento. Riferimento normativo: D.P.C.M. 14 ottobre 2026, n. 223."
   },
   {
-    "id": 19,
+    "id": 20,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "3 dic",
@@ -171,7 +180,7 @@
     "speech": "Gazzetta Ufficiale. Requisiti minimi di sicurezza delle macchine agricole - regolamento. Riferimento normativo: Decreto 21 ottobre 2026, n. 224."
   },
   {
-    "id": 20,
+    "id": 21,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "2 dic",
@@ -180,7 +189,7 @@
     "speech": "Gazzetta Ufficiale. Istituti e luoghi della cultura - spazi per l'allattamento e la cura dei neonati. Riferimento normativo: L. 18 novembre 2026, n. 222."
   },
   {
-    "id": 21,
+    "id": 22,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "1 dic",
@@ -189,7 +198,7 @@
     "speech": "Gazzetta Ufficiale. Istruttorie ambientali, problemi climatici, economia circolare - conversione d.l. 177/2026. Riferimento normativo: L.  30 novembre 2026, n. 221."
   },
   {
-    "id": 22,
+    "id": 23,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "30 nov",
@@ -198,7 +207,7 @@
     "speech": "Gazzetta Ufficiale. Infrastrutture, trasporti e societa' pubbliche - disposizioni urgenti. Riferimento normativo: D.L. 30 novembre 2026, n. 220."
   },
   {
-    "id": 23,
+    "id": 24,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "27 nov",
@@ -207,7 +216,7 @@
     "speech": "Gazzetta Ufficiale. Giustizia, ministero dell'interno, impianti di interesse strategico - conversione d.l. 168/2026. Riferimento normativo: L.  27 novembre 2026, n. 218."
   },
   {
-    "id": 24,
+    "id": 25,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "27 nov",
@@ -216,21 +225,12 @@
     "speech": "Gazzetta Ufficiale. Integrazione studenti stranieri, scuola e ricerca - conversione d.l. 170/2026. Riferimento normativo: L.  27 novembre 2026, n. 219."
   },
   {
-    "id": 25,
+    "id": 26,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "26 nov",
     "titolo": "Assistenza spirituale per la protezione civile - intesa pcm e cei",
     "sintesi": "D.P.R.  15 settembre 2026, n. 217",
     "speech": "Gazzetta Ufficiale. Assistenza spirituale per la protezione civile - intesa pcm e cei. Riferimento normativo: D.P.R.  15 settembre 2026, n. 217."
-  },
-  {
-    "id": 26,
-    "tag": "fiscale",
-    "fonte": "Gazzetta Ufficiale",
-    "data": "25 nov",
-    "titolo": "Ordinamento forense - riforma",
-    "sintesi": "D.Lgs. 25 novembre 2026, n. 216",
-    "speech": "Gazzetta Ufficiale. Ordinamento forense - riforma. Riferimento normativo: D.Lgs. 25 novembre 2026, n. 216."
   }
 ]
