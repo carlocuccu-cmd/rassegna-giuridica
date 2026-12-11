@@ -10,6 +10,24 @@
   },
   {
     "id": 2,
+    "tag": "fiscale",
+    "fonte": "Corte di Cassazione",
+    "data": "11 dic",
+    "titolo": "Quinta sezione tributaria — Tributi",
+    "sintesi": "Contributo di sbarco - Vettore aeronavale esercente servizio di trasporto di persone a scopo commerciale - Autorizzazione al collegamento verso isole - Presupposto impositivo - Necessità.",
+    "speech": "La Corte di Cassazione, quinta sezione tributaria, si è pronunciata su questi punti: Contributo di sbarco, Vettore aeronavale esercente servizio di trasporto di persone a scopo commerciale, Autorizzazione al collegamento verso isole, Presupposto impositivo, Necessità."
+  },
+  {
+    "id": 3,
+    "tag": "civile",
+    "fonte": "Corte di Cassazione",
+    "data": "11 dic",
+    "titolo": "Terza sezione — Esecuzione forzata",
+    "sintesi": "Esecuzione forzata immobiliare - Sequestro preventivo e confisca ordinaria - Rapporti con i creditori - Priorità temporale delle formalità pubblicitarie - Proseguibilità dell'esecuzione individuale - Effetti.",
+    "speech": "La Corte di Cassazione, terza sezione, si è pronunciata su questi punti: Esecuzione forzata immobiliare, Sequestro preventivo e confisca ordinaria, Rapporti con i creditori, Priorità temporale delle formalità pubblicitarie, Proseguibilità dell'esecuzione individuale, Effetti."
+  },
+  {
+    "id": 4,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "4 dic",
@@ -18,7 +36,7 @@
     "speech": "La Corte di Cassazione, prima sezione, si è pronunciata su questi punti: Accordi ex art. 11 l. n. 241 del 1990, Riparto di giurisdizione, Distinzione tra finalità pubblicistica perseguita dall’amministrazione mediante l’accordo e titolarità della potestà amministrativa, Configurabilità."
   },
   {
-    "id": 3,
+    "id": 5,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "1 dic",
@@ -27,7 +45,7 @@
     "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: 85. LAVORO., Lavoro subordinato, Omissione contributiva, Azione del lavoratore per la regolarizzazione della posizione assicurativa, Litisconsorzio necessario con l’ente previdenziale, Esclusione."
   },
   {
-    "id": 4,
+    "id": 6,
     "tag": "fiscale",
     "fonte": "Corte di Cassazione",
     "data": "30 nov",
@@ -36,7 +54,7 @@
     "speech": "La Corte di Cassazione, quinta sezione tributaria, si è pronunciata su questi punti: Irap, Intermediari finanziari, Base imponibile, Commissione di istruttoria veloce, Inclusione, Principio espresso ai sensi dell’art. 363-bis c.p.c."
   },
   {
-    "id": 5,
+    "id": 7,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "24 nov",
@@ -45,7 +63,7 @@
     "speech": "La Corte di Cassazione, terza sezione, si è pronunciata su questi punti: Ipoteca ex art. 77 d.P.R. n. 602 del 29/09/1973, Beni immobili costituiti in fondo patrimoniale con atto anteriore, Divieto ex art. 170 c.c. di procedere all’esecuzione sui beni costituiti in fondo patrimoniale e sui."
   },
   {
-    "id": 6,
+    "id": 8,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "24 nov",
@@ -54,7 +72,7 @@
     "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: 91. LOCAZIONE., Locazione di immobile ad uso abitativo, Conduttore che esercita la propria attività professionale e destina il bene ad uso foresteria, Opzione del locatore per il regime fiscale della c.d. cedolare."
   },
   {
-    "id": 7,
+    "id": 9,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "23 nov",
@@ -63,7 +81,7 @@
     "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: 137. SALUTE. Controversia relativa al pagamento del ticket per prestazioni sanitarie, Giurisdizione del giudice tributario, Sussistenza, Contestazione dell’obbligo di pagamento fondata sullo status di invalido -."
   },
   {
-    "id": 8,
+    "id": 10,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "19 nov",
@@ -72,7 +90,7 @@
     "speech": "La Corte di Cassazione, quarta sezione lavoro, si è pronunciata su questi punti: Trattamento di fine servizio, Computo dei periodi prestati presso altri enti, Legge regionale di interpretazione autentica, Restrizione retroattiva, Interferenza sul giudizio in corso, Questione di costituzionalità."
   },
   {
-    "id": 9,
+    "id": 11,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "9 nov",
@@ -81,31 +99,13 @@
     "speech": "La Corte di Cassazione, quarta sezione lavoro, si è pronunciata su questi punti: 85. LAVORO., Lavoro subordinato, Omissione contributiva, Azione del lavoratore per la regolarizzazione della posizione assicurativa, Litisconsorzio necessario con l’ente previdenziale, Esclusione."
   },
   {
-    "id": 10,
+    "id": 12,
     "tag": "civile",
     "fonte": "Corte di Cassazione",
     "data": "9 nov",
     "titolo": "Sezioni unite — Società",
     "sintesi": "Registro delle imprese - Iscrizione di domande giudiziali relative al trasferimento di quote societarie - Questione pregiudiziale ex art. 363 bis c.p.c. - Esclusione.",
     "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: Registro delle imprese, Iscrizione di domande giudiziali relative al trasferimento di quote societarie, Questione pregiudiziale ex art. 363 bis c.p.c., Esclusione."
-  },
-  {
-    "id": 11,
-    "tag": "civile",
-    "fonte": "Corte di Cassazione",
-    "data": "3 nov",
-    "titolo": "Sezioni unite — Giudizio di cassazione",
-    "sintesi": "72. GIURISDIZIONE ORDINARIA E AMMINISTRATIVA. - Ricorso incidentale della parte integralmente vittoriosa - Questione di giurisdizione - Natura condizionata de jure - Ordine di trattazione delle questioni - Magistrato…",
-    "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: 72. GIURISDIZIONE ORDINARIA E AMMINISTRATIVA., Ricorso incidentale della parte integralmente vittoriosa, Questione di giurisdizione, Natura condizionata de jure, Ordine di trattazione delle questioni, Magistrato."
-  },
-  {
-    "id": 12,
-    "tag": "civile",
-    "fonte": "Corte di Cassazione",
-    "data": "3 nov",
-    "titolo": "Sezioni unite — Risarcimento danni",
-    "sintesi": "85. LAVORO. - Responsabilità dello Stato - Personale delle aree dirigenziali del Servizio Sanitario Nazionale - Disciplina nazionale in tema di orario massimo di lavoro settimanale e riposo giornaliero - Violazione…",
-    "speech": "La Corte di Cassazione, sezioni unite, si è pronunciata su questi punti: 85. LAVORO., Responsabilità dello Stato, Personale delle aree dirigenziali del Servizio Sanitario Nazionale, Disciplina nazionale in tema di orario massimo di lavoro settimanale e riposo giornaliero, Violazione."
   },
   {
     "id": 13,
