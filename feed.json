@@ -111,13 +111,22 @@
     "id": 13,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
+    "data": "14 dic",
+    "titolo": "Qualita' dell'aria ambiente in europa - attuazione direttiva (ue)",
+    "sintesi": "D.Lgs. 11 novembre 2026, n. 229",
+    "speech": "Gazzetta Ufficiale. Qualita' dell'aria ambiente in europa - attuazione direttiva (ue). Riferimento normativo: D.Lgs. 11 novembre 2026, n. 229."
+  },
+  {
+    "id": 14,
+    "tag": "fiscale",
+    "fonte": "Gazzetta Ufficiale",
     "data": "9 dic",
     "titolo": "Settore agricolo - misure di consolidamento e sviluppo",
     "sintesi": "L. 27 novembre 2026, n. 228",
     "speech": "Gazzetta Ufficiale. Settore agricolo - misure di consolidamento e sviluppo. Riferimento normativo: L. 27 novembre 2026, n. 228."
   },
   {
-    "id": 14,
+    "id": 15,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "9 dic",
@@ -126,7 +135,7 @@
     "speech": "Gazzetta Ufficiale. Delitto di favoreggiamento reale - messa alla prova. Riferimento normativo: Sentenza 19/10 - 03/12/2026, n. 209."
   },
   {
-    "id": 15,
+    "id": 16,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "9 dic",
@@ -135,7 +144,7 @@
     "speech": "Gazzetta Ufficiale. Lavoro in carcere - determinazione del compenso. Riferimento normativo: Sentenza 21/10 - 04/12/2026, n. 211."
   },
   {
-    "id": 16,
+    "id": 17,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "7 dic",
@@ -144,7 +153,7 @@
     "speech": "Gazzetta Ufficiale. Iva per l'era digitale - attuazione direttiva (ue). Riferimento normativo: D.Lgs. 18 novembre 2026, n. 227."
   },
   {
-    "id": 17,
+    "id": 18,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "4 dic",
@@ -153,7 +162,7 @@
     "speech": "Gazzetta Ufficiale. Personale forze armate e forze di polizia - accordi sindacali 2025/2027. Riferimento normativo: G.U. n.283 del 4/12/2026, S.O. n.44."
   },
   {
-    "id": 18,
+    "id": 19,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "3 dic",
@@ -162,7 +171,7 @@
     "speech": "Gazzetta Ufficiale. Analisi e verifica d'impatto della regolamentazione e consultazione - regolamento. Riferimento normativo: D.P.C.M. 14 ottobre 2026, n. 223."
   },
   {
-    "id": 19,
+    "id": 20,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "3 dic",
@@ -171,7 +180,7 @@
     "speech": "Gazzetta Ufficiale. Requisiti minimi di sicurezza delle macchine agricole - regolamento. Riferimento normativo: Decreto 21 ottobre 2026, n. 224."
   },
   {
-    "id": 20,
+    "id": 21,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "2 dic",
@@ -180,21 +189,12 @@
     "speech": "Gazzetta Ufficiale. Istituti e luoghi della cultura - spazi per l'allattamento e la cura dei neonati. Riferimento normativo: L. 18 novembre 2026, n. 222."
   },
   {
-    "id": 21,
+    "id": 22,
     "tag": "fiscale",
     "fonte": "Gazzetta Ufficiale",
     "data": "1 dic",
     "titolo": "Istruttorie ambientali, problemi climatici, economia circolare - conversione d.l. 177/2026",
     "sintesi": "L.  30 novembre 2026, n. 221",
     "speech": "Gazzetta Ufficiale. Istruttorie ambientali, problemi climatici, economia circolare - conversione d.l. 177/2026. Riferimento normativo: L.  30 novembre 2026, n. 221."
-  },
-  {
-    "id": 22,
-    "tag": "fiscale",
-    "fonte": "Gazzetta Ufficiale",
-    "data": "30 nov",
-    "titolo": "Infrastrutture, trasporti e societa' pubbliche - disposizioni urgenti",
-    "sintesi": "D.L. 30 novembre 2026, n. 220",
-    "speech": "Gazzetta Ufficiale. Infrastrutture, trasporti e societa' pubbliche - disposizioni urgenti. Riferimento normativo: D.L. 30 novembre 2026, n. 220."
   }
 ]
